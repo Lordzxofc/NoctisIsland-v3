@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Noctis Island</string>
+    <string name="accessibility_service_label">Noctis Island (Ilha &amp; Gestos)</string>
+    <string name="accessibility_service_description">Exibe a ilha dinâmica AMOLED sobre a câmera frontal, detecta troca de app para gestos contextuais e executa ações rápidas (print e bloqueio). Nenhum conteúdo da tela é lido ou enviado.</string>
+    <string name="notification_listener_label">Noctis Island (Mídia &amp; Alertas)</string>
+
+    <string name="nav_home">Início</string>
+    <string name="nav_visual">Visual</string>
+    <string name="nav_gestures">Gestos</string>
+    <string name="nav_apps">Apps</string>
+
+    <string name="status_active">ATIVO</string>
+    <string name="status_inactive">PENDENTE</string>
+    <string name="status_optional">OPCIONAL</string>
+
+    <string name="msg_enable_accessibility_first">Ative o serviço de Acessibilidade primeiro para exibir a ilha.</string>
+    <string name="msg_saved">Configurações salvas.</string>
+    <string name="msg_reset_done">Calibração restaurada para o padrão.</string>
+    <string name="msg_backup_exported">Backup exportado com sucesso.</string>
+    <string name="msg_backup_imported">Backup importado com sucesso.</string>
+    <string name="msg_backup_error">Falha ao processar o arquivo de backup.</string>
+    <string name="msg_dnd_needed">Permita acesso ao Não Perturbe para alternar o modo silencioso.</string>
+    <string name="msg_reply_sent">Resposta enviada.</string>
+    <string name="msg_reply_failed">Não foi possível enviar a resposta.</string>
+    <string name="msg_timer_done">Timer concluído</string>
+</resources>
